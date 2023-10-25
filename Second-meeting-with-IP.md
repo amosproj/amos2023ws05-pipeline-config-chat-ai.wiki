@@ -3,7 +3,7 @@ On _[insert date here]_, we've scheduled a meeting with our IP to address two pr
 1. Delineate the project requirements (both product and technical).
 2. Address questions related to the configuration of the SD's environment.
 ## Clarifying the Project Requirements
-During our recent Wednesday session, several team members voiced concerns about ambiguities surrounding the project requirements. To streamline our discussions and ensure we're all on the same page, let's categorize our requirements into **product** and **technical **segments. We suggest to use this differentiation for the whole length of the project.
+During our recent Wednesday session, several team members voiced concerns about ambiguities surrounding the project requirements. To streamline our discussions and ensure we're all on the same page, let's categorize our requirements into **product** and **technical** segments. We suggest to use this differentiation for the whole length of the project.
 
 **Product Requirements** aim to paint a holistic picture of the project. This encompasses the broader vision, user experience, integration touchpoints, and expected business outcomes. Think of it as our compass – guiding us towards what the end user and stakeholders really want.
 
