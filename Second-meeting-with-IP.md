@@ -44,18 +44,16 @@ Your POs
 * Are there specific KPIs (Key Performance Indicators) that we should be aware of?
 
 ### Technical questions (to be asked by the SDs)
-1. Technical Details:
-* Are there existing APIs or interfaces for the RTDIP system that we need to be aware of?
-* Do you have specifications or documentation for how the PySpark code should be generated or formatted?
+**************1. Technical Details:**************
+* "This project is to develop a chatAI based user interface for the description and configuration of RTDIP data pipelines."  LIKE MORE CLARIFICATIONS ?
+* Provide us with a demo where we can see how the pipeline will be executed? We run on Spark session errors while trying to build the pipeline from the "jobs" section under "Pipelines".
+*Do you have specifications for how the PySpark configuration block should be generated or formatted? (because we faced the Databricks component requirements).
+*Expectations for the architecture of the project ? 
+
+----
 2. Implementation:
-* Are there specific libraries or technologies you want to be used, or are we free to select based on the project needs?
-* What are the performance expectations for the chat AI? (Response time, handling multiple users, etc.)
-3. Error Handling:
-* How should the system handle invalid or ambiguous input from users?
-* What feedback or error messages should be displayed to users?
-4. Testing and Deployment:
-* Are there specific environments where this chat AI will be deployed? (e.g., cloud, on-premises)
+* U guys said that u want us to use Flask as a frontend framework ? why not like Django (JUST TO MAKE SURE , not oblig question)
+[* What are the performance expectations for the chat AI? (Response time, handling multiple users, etc.)]
+3. Testing and Deployment:
 * What are the testing requirements or criteria for the chat AI interface?
-5. Maintenance and Future Considerations:
-* How will updates or changes to the RTDIP system affect the chat AI interface?
-* Are there future features or expansions planned for the RTDIP that we should design for now?
+
