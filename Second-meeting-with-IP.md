@@ -1,5 +1,5 @@
 # Greetings Team!
-On _[insert date here]_, we've scheduled a meeting with our IP to address two primary concerns:
+On _Friday at 14:30 UK / 15:30 CET_, we've scheduled a meeting with our IP to address two primary concerns:
 1. Delineate the project requirements (both product and technical).
 2. Address questions related to the configuration of the SD's environment.
 ## Clarifying the Project Requirements
