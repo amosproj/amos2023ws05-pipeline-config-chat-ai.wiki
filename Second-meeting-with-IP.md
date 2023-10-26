@@ -44,13 +44,16 @@ Your POs
 * Are there specific KPIs (Key Performance Indicators) that we should be aware of?
 
 ### Technical questions (to be asked by the SDs)
-**************1. Technical Details:**************
+
+(IMPORTANT QUESTIONS)
+1. Technical Details:
 * "This project is to develop a chatAI based user interface for the description and configuration of RTDIP data pipelines."  LIKE MORE CLARIFICATIONS ?
 * Provide us with a demo where we can see how the pipeline will be executed? We run on Spark session errors while trying to build the pipeline from the "jobs" section under "Pipelines".
-*Do you have specifications for how the PySpark configuration block should be generated or formatted? (because we faced the Databricks component requirements).
-*Expectations for the architecture of the project ? 
+* Do you have specifications for how the PySpark configuration block should be generated or formatted? (because we faced the Databricks component requirements).
+* Expectations for the architecture of the project ? 
 
-----
+
+(OPTIONAL QUESTIONS)
 2. Implementation:
 * U guys said that u want us to use Flask as a frontend framework ? why not like Django (JUST TO MAKE SURE , not oblig question)
 [* What are the performance expectations for the chat AI? (Response time, handling multiple users, etc.)]
