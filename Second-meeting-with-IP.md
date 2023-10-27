@@ -28,16 +28,16 @@ Your POs
 ### Product questions (to be asked by the POs)
 1. Purpose and Goals:
 * What are the primary objectives of integrating a chat AI for the RTDIP configuration? (What will the product be used for)
-* Who are the primary users or stakeholders, and what are their specific needs?
+* Who are the primary users or stakeholders, and what are their specific needs? *Meeting
 2. User Experience:
 * Do you have a specific vision or design in mind for the user interface?
 * How do you envision users interacting with the chat AI? Are there specific commands or natural language prompts they should use?
-* What is the expected user journey from starting a conversation to completing the RTDIP configuration?
+* What is the expected user journey from starting a conversation to completing the RTDIP configuration? *Meeting
 3. Integration:
 * Are there any existing systems or platforms that the chat AI needs to integrate with?
 * How will the RTDIP chat AI interface be accessed – standalone application, web interface, integrated into another system?
 4. Features and Scope:
-* What specific features or functionalities are must-haves versus nice-to-haves?
+* What specific features or functionalities are must-haves versus nice-to-haves? * Meeting
 * Are there any security or authentication considerations for accessing and configuring the RTDIP?
 5. Success Metrics:
 * How will the success of the chat AI be measured?
