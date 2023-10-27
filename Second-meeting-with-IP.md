@@ -27,7 +27,7 @@ Your POs
 **Note: These are just examples, you, the SDs, don't have to use them. This part is intended to reflect the difference between the product requirements to technical requirements.**
 ### Product questions (to be asked by the POs)
 1. Purpose and Goals:
-* What are the primary objectives of integrating a chat AI for the RTDIP configuration?
+* What are the primary objectives of integrating a chat AI for the RTDIP configuration? (What will the product be used for)
 * Who are the primary users or stakeholders, and what are their specific needs?
 2. User Experience:
 * Do you have a specific vision or design in mind for the user interface?
