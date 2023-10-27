@@ -64,7 +64,7 @@ Your POs
 ***
 ## Agenda
 * Intro (new member- Avi)
-* What was done already
+* SDs, go through what was done already
 * Try to get an answer for the three product questions (marked in the questions list by *Meeting) and three technical questions (under "Important questions").
 * Explain to IP that rest of the questions will be sent by email
 * Set up a recurring meeting date and time with IP
