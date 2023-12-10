@@ -1,7 +1,7 @@
 ## **Overview**
 This software is designed to provide users with information from the RTDIP Data using a chat interface. It uses Langchain for processing language model applications, OpenAI's language model for generating responses, and Streamlit for the user interface.
 
-**## Components**
+## **Components**
 * **Streamlit UI:** This is the front end of the application where users interact with the system. It's a simple chat interface where users can type their queries.
 *** Langchain: ** This component acts as a bridge between the Streamlit UI and the OpenAI model and the content store. It processes user queries and handles the logic for chaining different components together.
 * **OpenAI Model:** This is the core of the response generation system. It uses the data retrieved from the RAG Content Store to generate answers to user queries.
