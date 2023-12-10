@@ -1,4 +1,4 @@
-Obtain an API Key from "https://platform.openai.com/api-keys", then follow these steps to set up and run the software:
+### Obtain an API Key from "https://platform.openai.com/api-keys", then follow these steps to set up and run the software:
 
 ### 1. Clone the repository: git clone https://github.com/amosproj/amos2023ws05-pipeline-config-chat-ai.git
 ### 2. Install the required dependencies: 
