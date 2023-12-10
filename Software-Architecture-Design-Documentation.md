@@ -12,8 +12,8 @@ This software is designed to provide users with information from the RTDIP Data 
 * Query Processing: The Streamlit UI sends this query to Langchain.
 * Data Retrieval: Langchain communicates with the OpenAI model, which then accesses the RAG Content Store to fetch relevant RTDIP Data.
 * Response Generation: The OpenAI model uses this data to generate a response to the user's query.
-* Display Response: This response is sent back through Langchain to the Streamlit UI, which then displays it to the user.
+* Display Response: This response is sent back through Langchain to the Streamlit UI, which then displays it to the user's query.
 
-**## Key Features**
+## **Key Features**
 * Simple User Interface: The Streamlit UI is user-friendly, making it easy for users to input their queries and receive responses.
 * Efficient Data Handling: Langchain efficiently manages the flow of data between the UI, the OpenAI model, and the RAG Content Store.
