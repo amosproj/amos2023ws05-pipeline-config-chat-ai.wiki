@@ -18,7 +18,7 @@ Before you begin, ensure that you have:
 
 ### Accessing the Assistant
 
-To begin using the RTDIP-SDK Pipeline Configuration Assistant, you'll first need to set it up on your system. Detailed instructions for building and deploying the assistant can be found in our [Building and Deploying Documentation](https://amosproj/amos2023ws05-pipeline-config-chat-ai/wiki/Building-and-Deploying). This guide will walk you through the necessary steps to get the assistant up and running.
+To begin using the RTDIP-SDK Pipeline Configuration Assistant, you'll first need to set it up on your system. Detailed instructions for building and deploying the assistant can be found in our [Building and Deploying Documentation](https://github.com/amosproj/amos2023ws05-pipeline-config-chat-ai/wiki/Build-and-Deploy-Steps). This guide will walk you through the necessary steps to get the assistant up and running.
 
 Once you have successfully deployed the assistant, you can access it through the provided URL. 
 
