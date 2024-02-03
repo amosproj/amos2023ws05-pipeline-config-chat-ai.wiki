@@ -32,10 +32,10 @@ Once you have successfully deployed the assistant, you can access it through the
 
 #### Receiving Answers
 
- **Viewing Responses**: After submitting your query, the assistant will process it and display a suggested pipeline configuration or related information.
+ After submitting your query, the assistant will process it and display a suggested pipeline configuration or related information.
 
 Example :
-![Screenshot 2024-01-31 at 11 03 19](https://github.com/amosproj/amos2023ws05-pipeline-config-chat-ai/assets/62404292/0f143cac-9098-495a-a035-582810b502c8)
+   ![Screenshot 2024-01-31 at 11 03 19](https://github.com/amosproj/amos2023ws05-pipeline-config-chat-ai/assets/62404292/0f143cac-9098-495a-a035-582810b502c8)
 
 
 #### Interacting with Content Store
