@@ -10,9 +10,9 @@ Welcome to the RTDIP-SDK Pipeline Configuration Assistant. This tool leverages a
 
 Before you begin, ensure that you have:
 
-- A basic understanding of RTDIP-SDK pipeline configurations.
+- Python version 3.11 or higher
 - An OpenAI Access Token
-- Docker 
+- Docker Desktop
 
 ---
 
@@ -27,30 +27,35 @@ Once you have successfully deployed the assistant, you can access it through the
 #### Submitting Queries
 
 1. **Input Query**: In the provided input field, type your query related to RTDIP-SDK pipeline configurations. For example, 
-"Connect to a Google Cloud Storage, download logs in JSON format, conduct sentiment analysis, and then store the results in a Google BigQuery table."
-2. **Submit Query**: Press the 'Enter' key or click the 'Submit' button to send your query to the assistant.
+"I would like to use RTDIP components to read from SparkDeltaSource, transform using PandasToPySparkTransformer, then write to SparkEventhubDestination , return Python code ."
+2. **Submit Query**: Press the 'Enter' key  to send your query to the assistant.
 
-#### Receiving Suggestions
+#### Receiving Answers
 
-1. **Viewing Responses**: After submitting your query, the assistant will process it and display a suggested pipeline configuration or related information.
-2. **Additional Information**: Make sure
+ **Viewing Responses**: After submitting your query, the assistant will process it and display a suggested pipeline configuration or related information.
+
+Example :
+![Screenshot 2024-01-31 at 11 03 19](https://github.com/amosproj/amos2023ws05-pipeline-config-chat-ai/assets/62404292/0f143cac-9098-495a-a035-582810b502c8)
 
 
-#### Interacting with Content Hub
+#### Interacting with Content Store
 
-- The assistant is connected to a content hub that contains samples and templates of various RTDIP-SDK pipeline configurations.
+- The assistant is connected to a content store that contains the examples of various RTDIP-SDK pipeline configurations.
 - You can ask for specific examples or templates, and the assistant will retrieve relevant content from the hub.
 
 ### Best Practices for Querying
 
 - Be specific in your queries to receive the most accurate suggestions.
 - Use relevant keywords related to the RTDIP-SDK pipeline configurations.
-- If unclear, ask follow-up questions for more detailed explanations.
+-If you specify a source, transformer, or destination that is not present in the content store, the output will still be correct. However, it will include the message 'Specify the required arguments and methods for the transformer' to prompt the user for additional input.
+<img width="677" alt="Screenshot 2024-02-03 020550" src="https://github.com/amosproj/amos2023ws05-pipeline-config-chat-ai/assets/62404292/6cd66eb2-17dd-4ebc-aa94-1e12b40910c7">
+
 
 ### Troubleshooting
 
-- **Unclear Responses**: If the assistant's response is not clear, try rephrasing your query with more specific information.
 - **No Response**: If you do not receive any response, verify your internet connection and try resubmitting your query.
+- **Unclear Responses**: If the assistant's response is not clear, try rephrasing your query with more specific explanations.
+
 
 
 ### FAQ
@@ -59,4 +64,4 @@ Once you have successfully deployed the assistant, you can access it through the
 A: No, you can submit as many queries as you like.
 
 Q: What should I do if the assistant's suggestions don't fully meet my requirements?
-A: While the assistant aims to provide the most relevant suggestions based on your query, it might not always cover every specific requirement. In such cases, you can refine your query for more precision or consult the detailed documentation available in our [content hub](https://github.com/amosproj/amos2023ws05-pipeline-config-chat-ai/tree/main/src/RAG). 
+A: While the assistant aims to provide the most relevant suggestions based on your query, it might not always cover every specific requirement. In such cases, you can refine your query for more precision .
