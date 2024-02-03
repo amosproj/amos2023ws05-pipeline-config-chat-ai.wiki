@@ -1,10 +1,12 @@
 ## **Overview**
 This software leverages a sophisticated architecture to deliver information from the RTDIP Repository through a chat interface. Utilizing LangChain for intelligent process orchestration, the LLM for advanced response generation, and Streamlit for an intuitive user interface, the system ensures a seamless user experience.
-![Alt](https://github.com/amosproj/amos2023ws05-pipeline-config-chat-ai/tree/main/Documentation/SoftwareArchitecture.png)
+![](https://github.com/amosproj/amos2023ws05-pipeline-config-chat-ai/tree/main/Documentation/SoftwareArchitecture.png)
 ## **Components**
 * **Streamlit UI:** ThThe user-facing component, presenting a streamlined chat interface for inputting queries. Designed for ease of use, it guides users through the query process with a clean and responsive layout.
-* **Langchain: ** This component acts as a bridge between the Streamlit UI and the OpenAI model and the content store. It processes user queries and handles the logic for chaining different components together.
-* **Vector DB (Chroma): ** Chroma is a vector database optimized for high-speed semantic searches, crucial for fetching pertinent information swiftly.
+* **Langchain:** This component acts as a bridge between the Streamlit UI and the OpenAI model and the content store. It processes user queries and handles the logic for chaining different components together.
+* **Vector DB (Chroma):
+![Software Architecture](https://github.com/amosproj/amos2023ws05-pipeline-config-chat-ai/assets/62404292/1415332c-f3fb-49cf-88bc-820b6cc014a5)
+** Chroma is a vector database optimized for high-speed semantic searches, crucial for fetching pertinent information swiftly.
 * **OpenAI Model:**  At the heart of response formulation, the LLM taps into the rich data from Vector DB to construct accurate and contextually relevant answers to user queries.
 * **RTDIP Repository:** The source of content, this repository houses the documents that are methodically chunked and segmented to prepare for the embedding process.
 
