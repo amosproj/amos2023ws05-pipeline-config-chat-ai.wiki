@@ -43,6 +43,14 @@ Example :
 - The assistant is connected to a content store that contains the examples of various RTDIP-SDK pipeline configurations.
 - You can ask for specific examples or templates, and the assistant will retrieve relevant content from the hub.
 
+
+#### Updating Content Store
+
+The "Update Content Store" button is designed to synchronize your local content store with the latest updates from the 'core' of the RTDIP repository. When new sources, transformers, or destinations are committed to the repository, clicking this button will trigger the script to selectively check out these updates and apply them to your local content store. The script initializes a local repository, configures it for sparse checkout, pulls the specific content from the remote repository, and then copies it over to the designated local directory, ensuring that your local store is up-to-date with the remote repository's latest developments.
+
+<img width="499" alt="Screenshot 2024-02-03 021236" src="https://github.com/amosproj/amos2023ws05-pipeline-config-chat-ai/assets/62404292/f64f6928-6666-40f4-b92b-306c9aa64fb7">
+
+
 ### Best Practices for Querying
 
 - Be specific in your queries to receive the most accurate suggestions.
@@ -63,5 +71,5 @@ Example :
 **Q: Is there a limit to the number of queries I can submit?**  
 A: No, you can submit as many queries as you like.
 
-Q: What should I do if the assistant's suggestions don't fully meet my requirements?
+**Q: What should I do if the assistant's suggestions don't fully meet my requirements?**
 A: While the assistant aims to provide the most relevant suggestions based on your query, it might not always cover every specific requirement. In such cases, you can refine your query for more precision .
