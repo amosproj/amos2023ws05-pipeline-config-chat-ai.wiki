@@ -56,7 +56,7 @@ The "Update Content Store" button is designed to synchronize your local content 
 
 - Be specific in your queries to receive the most accurate suggestions.
 - Use relevant keywords related to the RTDIP-SDK pipeline configurations.
--If you specify a source, transformer, or destination that is not present in the content store, the output will still be correct. However, it will include the message 'Specify the required arguments and methods for the transformer' to prompt the user for additional input.
+- If you specify a source, transformer, or destination that is not present in the content store, the output will still be correct. However, it will include the message 'Specify the required arguments and methods for the transformer' to prompt the user for additional input.
 
 <img width="500" alt="Screenshot 2024-02-03 020550" src="https://github.com/amosproj/amos2023ws05-pipeline-config-chat-ai/assets/62404292/6cd66eb2-17dd-4ebc-aa94-1e12b40910c7">
 
