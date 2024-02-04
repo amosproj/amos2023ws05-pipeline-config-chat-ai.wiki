@@ -2,14 +2,28 @@
 
 ### 1. Clone the repository: git clone https://github.com/amosproj/amos2023ws05-pipeline-config-chat-ai.git
 ### 2. Install the required dependencies: 
-* pip install -r requirements.txt
+```
+pip install -r requirements.txt
+```
 
 ### 3. To run the software without Docker:
 * Navigate to the 'ChatUI_streamlit' directory:  
+```
 cd.\src\ChatUI_streamlit\
+```
+
 * Run the Streamlit app: 
-  streamlit run app.py
+ ```
+streamlit run app.py
+```
 
 ### 4. To run it with Docker:
-* Build the Docker image: docker build -t my-streamlit-app.
-* Run the Docker container: docker run -p 8501:8501my-streamlit-app
+* Build the Docker image: 
+```
+docker build -t my-streamlit-app.
+```
+
+* Run the Docker container: 
+```
+docker run -p 8501:8501my-streamlit-app
+```
