@@ -9,13 +9,13 @@ This software leverages a sophisticated architecture to deliver information from
 * **RTDIP Repository:** The source of content, this repository houses the documents that are methodically chunked and segmented to prepare for the embedding process.
 
 ## **Workflow**
-*User Query Initiation: Interaction commences with the user entering a query into the Streamlit UI.
-*Query Transmission: Streamlit UI relays the query to LangChain for processing.
-*Semantic Search Activation: LangChain conducts a semantic search within Vector DB (Chroma), leveraging generated embeddings to pinpoint relevant RTDIP Data.
-*Response Formulation: The LLM crafts a response using the retrieved data, ensuring relevance and accuracy.
-*Response Delivery: LangChain routes the generated response back to Streamlit UI, culminating in the display of the answer to the user.
+* User Query Initiation: Interaction commences with the user entering a query into the Streamlit UI.
+* Query Transmission: Streamlit UI relays the query to LangChain for processing.
+* Semantic Search Activation: LangChain conducts a semantic search within Vector DB (Chroma), leveraging generated embeddings to pinpoint relevant RTDIP Data.
+* Response Formulation: The LLM crafts a response using the retrieved data, ensuring relevance and accuracy.
+* Response Delivery: LangChain routes the generated response back to Streamlit UI, culminating in the display of the answer to the user.
 
 ## **Key Features**
-*Intuitive Interaction: The Streamlit UI is engineered for accessibility, simplifying query input and comprehension of responses.
-*Streamlined Data Flow: LangChain guarantees a smooth and efficient data exchange between interfaces and databases, contributing to system responsiveness.
-*Advanced Semantic Search: The inclusion of semantic search capabilities allows the system to understand and fulfill user queries with a high degree of relevance.
+* Intuitive Interaction: The Streamlit UI is engineered for accessibility, simplifying query input and comprehension of responses.
+* Streamlined Data Flow: LangChain guarantees a smooth and efficient data exchange between interfaces and databases, contributing to system responsiveness.
+* Advanced Semantic Search: The inclusion of semantic search capabilities allows the system to understand and fulfill user queries with a high degree of relevance.
