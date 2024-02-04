@@ -20,7 +20,7 @@ streamlit run app.py
 ### 4. To run it with Docker:
 * Build the Docker image: 
 ```
-docker build -t my-streamlit-app.
+docker build -t my-streamlit-app .
 ```
 
 * Run the Docker container: 
