@@ -5,6 +5,6 @@ Here, you'll discover detailed information on build and deploy steps, software a
 ## Wiki Pages
 [Build and Deploy Steps](https://github.com/amosproj/amos2023ws05-pipeline-config-chat-ai/wiki/Build-and-Deploy-Steps)  
 
-[Software Architecture Design](https://github.com/amosproj/amos2023ws05-pipeline-config-chat-ai/wiki/Software-Architecture-Design-Documentation)  
+[Software Architecture Design](https://github.com/amosproj/amos2023ws05-pipeline-config-chat-ai/wiki/Software-Architecture-Design)
 
 [User Documentation](https://github.com/amosproj/amos2023ws05-pipeline-config-chat-ai/wiki/User-Documentation)
